@@ -2,8 +2,10 @@
 
 A MySQL database modeled on [Poshmark](https://poshmark.com), an online marketplace for new and secondhand clothing. It tracks every step of a sale, from listing to like, offer, order, shipment and review. On top of the database, SQL queries answer real business questions, and a small web interface shows it working.
 
-**Author:** Angela Garcia-Carvajal
-**Course project:** Database Systems, Lawrence University, Fall 2026
+**Author:**
+Angela Garcia-Carvajal
+**Course project:**
+Database Systems, Lawrence University, Fall 2026
 **Tools:** MySQL, MySQL Workbench, SQL, draw.io, HTML/CSS/JavaScript, Node.js
 
 ---
