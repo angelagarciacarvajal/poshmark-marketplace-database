@@ -5,6 +5,7 @@ A MySQL database modeled on [Poshmark](https://poshmark.com), an online marketpl
 **Author:**
 
 Angela Garcia-Carvajal
+
 **Course project:**
 
 Database Systems, Lawrence University, Fall 2026
